@@ -1,0 +1,4 @@
+jobsearch/state/
+state/
+__pycache__/
+*.pyc
