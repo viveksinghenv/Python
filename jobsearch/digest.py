@@ -279,15 +279,39 @@ def build_messages(d, status):
     return msgs, kb
 
 
+def clean_token(raw):
+    """Accept the token even if the secret was pasted with a label, quotes,
+    backticks or spaces around it (e.g. 'TELEGRAM_BOT_TOKEN: `123:ABC`')."""
+    m = re.search(r"(\d{6,}:[A-Za-z0-9_-]{30,})", raw or "")
+    return m.group(1) if m else (raw or "").strip()
+
+
+def summary(line):
+    """Also show key results on the run's Summary page in GitHub."""
+    print(line)
+    path = os.getenv("GITHUB_STEP_SUMMARY")
+    if path:
+        with open(path, "a", encoding="utf-8") as f:
+            f.write(line + "\n\n")
+
+
 def send_telegram(d, status, xlsx):
-    token = os.getenv("TELEGRAM_BOT_TOKEN")
+    token = clean_token(os.getenv("TELEGRAM_BOT_TOKEN"))
     msgs, kb = build_messages(d, status)
     if not token:
         print("TELEGRAM_BOT_TOKEN not set - message preview:\n")
         print("\n".join(msgs))
         return
+    me = tg("getMe", token)
+    if not me.get("ok"):
+        summary("❌ Telegram: the TELEGRAM_BOT_TOKEN secret is not a valid bot token. "
+                "Edit the secret so it contains only the token from BotFather (digits, a colon, then letters), "
+                "with no label, quotes or spaces.")
+        return
     cid = chat_id(token)
     if not cid:
+        summary(f"❌ Telegram: bot @{me['result'].get('username')} is fine, but no chat found. "
+                "Open the bot in Telegram, press Start, send it a message, then run the workflow again.")
         return
     for i, m in enumerate(msgs):
         extra = {"reply_markup": json.dumps({"inline_keyboard": kb})} if i == len(msgs) - 1 and kb else {}
@@ -296,7 +320,7 @@ def send_telegram(d, status, xlsx):
     with open(xlsx, "rb") as f:
         tg("sendDocument", token, data={"chat_id": cid, "caption": "All new jobs, scored (career-ops rubric)"},
            files={"document": (f"daily_digest_{TODAY}.xlsx", f)})
-    print(f"  Telegram: sent {len(msgs)} message(s) + Excel")
+    summary(f"✅ Telegram: digest sent to chat {cid} ({len(d)} new jobs).")
 
 
 def main():
