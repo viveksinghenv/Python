@@ -44,6 +44,9 @@ PROVIDERS = {
     "jobs.ac.uk": "jobs.ac.uk alert",
     "nature.com": "Nature Careers alert",
     "euraxess": "EURAXESS alert",
+    "RTD-ERA-TALENT-PLATFORM@ec.europa.eu": "EURAXESS alert",   # EURAXESS's real sender
+    "eurojobs": "Eurojobs alert",
+    "researchgatemail.net": "ResearchGate alert",
     "timeshighereducation.com": "THE alert",
     "devnetjobsindia": "DevNet alert",
     "glassdoor": "Glassdoor alert",
@@ -63,6 +66,7 @@ JOB_LINK = {
     "DevNet alert": re.compile(r"JobDescription", re.I),
     "Glassdoor alert": re.compile(r"glassdoor\.[a-z.]+/(job-listing|partner/jobListing)", re.I),
     "ResearchGate alert": re.compile(r"researchgate\.net/job/", re.I),
+    "Eurojobs alert": re.compile(r"eurojobs\.com/.*(job|vacanc)", re.I),
 }
 NOT_A_TITLE = re.compile(
     r"unsubscribe|view all|see all|see more|manage|settings|preferences|privacy|help|"
