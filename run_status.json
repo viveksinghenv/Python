@@ -1,0 +1,16 @@
+[
+ {
+  "crawler": "remote",
+  "ok": true,
+  "exit_code": 0,
+  "minutes": 5.0,
+  "note": ""
+ },
+ {
+  "crawler": "email",
+  "ok": true,
+  "exit_code": 0,
+  "minutes": 0.0,
+  "note": ""
+ }
+]
