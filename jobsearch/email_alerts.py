@@ -159,7 +159,8 @@ def company_location(snippet, title):
 
 
 def main():
-    user, pw = os.getenv("GMAIL_ADDRESS"), os.getenv("GMAIL_APP_PASSWORD")
+    user = re.sub(r"^.*?:\s*", "", (os.getenv("GMAIL_ADDRESS") or "").strip()).strip("`'\" ")
+    pw = re.sub(r"^GMAIL_APP_PASSWORD\s*:\s*", "", (os.getenv("GMAIL_APP_PASSWORD") or "").strip()).strip("`'\"")
     if not user or not pw:
         print("Email alerts: skipped (GMAIL_ADDRESS / GMAIL_APP_PASSWORD not set)")
         return
