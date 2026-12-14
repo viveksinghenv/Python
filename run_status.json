@@ -3,14 +3,7 @@
   "crawler": "remote",
   "ok": true,
   "exit_code": 0,
-  "minutes": 4.8,
-  "note": ""
- },
- {
-  "crawler": "email",
-  "ok": true,
-  "exit_code": 0,
-  "minutes": 0.0,
+  "minutes": 4.6,
   "note": ""
  }
 ]

@@ -1,12 +1,12 @@
 {
  "date": "2026-12-14",
- "generated_ist": "2026-12-14 16:13",
+ "generated_ist": "2026-12-14 16:28",
  "counts": {
-  "new_total": 2,
+  "new_total": 8,
   "apply_4plus": 0,
   "maybe_3to4": 0,
   "by_category": {
-   "Remote": 2
+   "Remote": 8
   }
  },
  "run_status": [
@@ -14,14 +14,7 @@
    "crawler": "remote",
    "ok": true,
    "exit_code": 0,
-   "minutes": 4.8,
-   "note": ""
-  },
-  {
-   "crawler": "email",
-   "ok": true,
-   "exit_code": 0,
-   "minutes": 0.0,
+   "minutes": 4.6,
    "note": ""
   }
  ],
