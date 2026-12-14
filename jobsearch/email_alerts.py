@@ -51,6 +51,12 @@ PROVIDERS = {
     "devnetjobsindia": "DevNet alert",
     "glassdoor": "Glassdoor alert",
     "researchgate": "ResearchGate alert",
+    "eurosciencejobs.com": "EuroScienceJobs alert",
+    "academicpositions.com": "AcademicPositions alert",
+    "jobs2web.com": "Employer alert (SuccessFactors)",   # AIB, University of Helsinki, ...
+    "devex.com": "Devex alert",
+    "wsp.com": "WSP alert",
+    "irishjobs.ie": "IrishJobs alert",
 }
 
 # Links that ARE a job advert, per provider (others are ignored)
@@ -67,7 +73,14 @@ JOB_LINK = {
     "Glassdoor alert": re.compile(r"glassdoor\.[a-z.]+/(job-listing|partner/jobListing)", re.I),
     "ResearchGate alert": re.compile(r"researchgate\.net/job/", re.I),
     "Eurojobs alert": re.compile(r"eurojobs\.com/.*(job|vacanc)", re.I),
+    "EuroScienceJobs alert": re.compile(r"eurosciencejobs\.com/job", re.I),
+    "AcademicPositions alert": re.compile(r"academicpositions\.[a-z.]+/ad/", re.I),
+    "Devex alert": re.compile(r"devex\.com/(jobs|funding|projects)", re.I),
+    "IrishJobs alert": re.compile(r"irishjobs\.ie/.*job", re.I),
 }
+# Senders without a specific pattern, or whose links are all tracking
+# redirects: accept links that look like a job advert.
+GENERIC_JOB_LINK = re.compile(r"job|vacanc|position|career|opportunit|/ad/|listing|requisition|apply", re.I)
 NOT_A_TITLE = re.compile(
     r"unsubscribe|view all|see all|see more|manage|settings|preferences|privacy|help|"
     r"terms|download|app store|google play|sign in|log ?in|apply now|^apply$|view job|"
@@ -119,28 +132,38 @@ def canonical(url, provider):
     return url
 
 
-def parse_email(html, text, provider):
+def _parse_html(html, rx, provider):
     from bs4 import BeautifulSoup
     rows = []
+    soup = BeautifulSoup(html, "html.parser")
+    for a in soup.find_all("a", href=True):
+        href = a["href"].strip()
+        if not rx.search(href):
+            continue
+        title = a.get_text(" ", strip=True)
+        card = a.find_parent(["td", "tr", "table", "div"])
+        ctx = card.get_text(" ", strip=True) if card else title
+        if len(title) < 6 or NOT_A_TITLE.search(title):
+            # logo / "View job" links: borrow the card's first strong/heading text
+            h = card.find(["strong", "b", "h2", "h3", "h4"]) if card else None
+            title = h.get_text(" ", strip=True) if h else ""
+        if len(title) < 6 or len(title) > 160 or NOT_A_TITLE.search(title):
+            continue
+        rows.append({"title": title, "url": canonical(href, provider),
+                     "snippet": ctx[:400], "source": provider})
+    return rows
+
+
+def parse_email(html, text, provider):
     rx = JOB_LINK.get(provider)
     if html:
-        soup = BeautifulSoup(html, "html.parser")
-        for a in soup.find_all("a", href=True):
-            href = a["href"].strip()
-            if not rx or not rx.search(href):
-                continue
-            title = a.get_text(" ", strip=True)
-            card = a.find_parent(["td", "tr", "table", "div"])
-            ctx = card.get_text(" ", strip=True) if card else title
-            if len(title) < 6 or NOT_A_TITLE.search(title):
-                # logo / "View job" links: borrow the card's first strong/heading text
-                h = card.find(["strong", "b", "h2", "h3", "h4"]) if card else None
-                title = h.get_text(" ", strip=True) if h else ""
-            if len(title) < 6 or len(title) > 160 or NOT_A_TITLE.search(title):
-                continue
-            rows.append({"title": title, "url": canonical(href, provider),
-                         "snippet": ctx[:400], "source": provider})
-    elif text and rx:
+        rows = _parse_html(html, rx or GENERIC_JOB_LINK, provider)
+        if not rows and rx is not None:
+            rows = _parse_html(html, GENERIC_JOB_LINK, provider)
+        return rows
+    rows = []
+    rx = rx or GENERIC_JOB_LINK
+    if text:
         # plain-text alerts: "Job title\nhttps://...."
         lines = [l.strip() for l in text.splitlines()]
         for i, l in enumerate(lines):
