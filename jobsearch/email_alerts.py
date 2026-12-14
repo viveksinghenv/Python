@@ -57,6 +57,7 @@ PROVIDERS = {
     "devex.com": "Devex alert",
     "wsp.com": "WSP alert",
     "irishjobs.ie": "IrishJobs alert",
+    "gis-jobs-round-up": "GIS Jobs newsletter",   # karomapper+gis-jobs-round-up@substack.com
 }
 
 # Links that ARE a job advert, per provider (others are ignored)
