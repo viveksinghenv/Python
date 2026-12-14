@@ -93,7 +93,10 @@ def load_new():
             title = _s(r.get("title"))
             if not url.startswith("http") or not title:
                 continue
-            rec = {"crawler": name, "category": LABEL[name], "title": title,
+            category = LABEL[name]
+            if name == "email":                       # show which site the alert came from
+                category = _s(r.get("source")) or category   # e.g. "LinkedIn alert"
+            rec = {"crawler": name, "category": category, "title": title,
                    "company": _s(r.get(m.get("company", ""))),
                    "location": _s(r.get(m.get("location", ""))),
                    "country": _s(r.get(m.get("country", ""))),
