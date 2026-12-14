@@ -1,0 +1,85 @@
+name: Daily job search
+
+# Runs every morning (05:00 IST = 23:30 UTC the day before). GitHub can start
+# scheduled runs 5-30 min late; the digest usually reaches Telegram 06:00-07:00 IST.
+# Run it any time from the GitHub mobile app: Actions -> Daily job search -> Run workflow.
+on:
+  schedule:
+    - cron: "30 23 * * *"
+  workflow_dispatch:
+    inputs:
+      crawlers:
+        description: "Only these (comma list: consultancy,eu,india,remote,academic,faculty,csir_psu,email). Empty = all."
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-job-search
+  cancel-in-progress: false
+
+jobs:
+  search:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    env:
+      JOBSEARCH_CLOUD: "1"
+      # LinkedIn and Naukri block cloud servers -> covered by alert emails instead.
+      JOBSPY_SITES: "indeed"
+      STATE_DIR: ${{ github.workspace }}/state
+      CRAWLERS: ${{ github.event.inputs.crawlers }}
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+      GMAIL_ADDRESS: ${{ secrets.GMAIL_ADDRESS }}
+      GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+      MY_AGE: ${{ secrets.MY_AGE }}
+      RELIEFWEB_APPNAME: ${{ secrets.RELIEFWEB_APPNAME }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Load history (data branch)
+        run: |
+          git config user.name "job-search-bot"
+          git config user.email "${{ github.repository_owner }}@users.noreply.github.com"
+          if git ls-remote --exit-code --heads origin data >/dev/null; then
+            git fetch --depth=1 origin data:data
+            git worktree add state data
+          else
+            git worktree add --orphan -b data state
+            printf '*.xlsx\nlogs/\n*.tmp\n' > state/.gitignore
+            printf '# Job-search history (written by the Daily job search workflow)\n\nlatest/digest.json is read by the daily Claude career-ops review.\n' > state/README.md
+          fi
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+          cache-dependency-path: jobsearch/requirements.txt
+
+      - name: Install
+        run: |
+          pip install -r jobsearch/requirements.txt
+          python -m playwright install --with-deps chromium
+
+      - name: Run crawlers, digest, Telegram
+        run: python jobsearch/run_all.py
+
+      - name: Save history + digest
+        if: always()
+        run: |
+          cd state
+          git add -A
+          git commit -q -m "Job search $(TZ=Asia/Kolkata date +%F)" || echo "nothing to commit"
+          git push -q origin data
+
+      - name: Keep results as a download (14 days)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: job-results-${{ github.run_number }}
+          path: |
+            state/**/*.xlsx
+            state/logs/
+          retention-days: 14

@@ -1,5 +1,7 @@
 __pycache__/
 *.pyc
 .ipynb_checkpoints/
-notebooks/**/data/
 .pytest_cache/
+notebooks/**/data/
+jobsearch/state/
+state/
