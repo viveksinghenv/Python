@@ -1,12 +1,12 @@
 {
  "date": "2026-12-14",
- "generated_ist": "2026-12-14 15:43",
+ "generated_ist": "2026-12-14 16:13",
  "counts": {
-  "new_total": 145,
-  "apply_4plus": 2,
-  "maybe_3to4": 11,
+  "new_total": 2,
+  "apply_4plus": 0,
+  "maybe_3to4": 0,
   "by_category": {
-   "Remote": 145
+   "Remote": 2
   }
  },
  "run_status": [
@@ -14,7 +14,7 @@
    "crawler": "remote",
    "ok": true,
    "exit_code": 0,
-   "minutes": 5.0,
+   "minutes": 4.8,
    "note": ""
   },
   {
@@ -25,175 +25,5 @@
    "note": ""
   }
  ],
- "jobs": [
-  {
-   "career_ops_score": 4.5,
-   "band": "Strong apply",
-   "title": "Expert Mentor \u2013 Environmental Science, Marine Research, Remote Sensing & GIS",
-   "company": "Nano Science and Technology Consortium (NSTC)",
-   "country": "India",
-   "location": "Asia: Remote, India",
-   "category": "Remote",
-   "archetype": "GIS / Remote Sensing Consultant",
-   "red_flags": "",
-   "detail": "Geo / EO / Water",
-   "url": "https://in.indeed.com/viewjob?jk=69435dcac7ab06f1"
-  },
-  {
-   "career_ops_score": 4.5,
-   "band": "Strong apply",
-   "title": "Senior GeoAI Engineer (Remote Sensing & GIS)",
-   "company": "Remotebase",
-   "country": "Saudi Arabia",
-   "location": "Middle East: Saudi Arabia",
-   "category": "Remote",
-   "archetype": "GIS / Remote Sensing Consultant",
-   "red_flags": "",
-   "detail": "Geo / EO / Water",
-   "url": "https://himalayas.app/companies/remotebase/jobs"
-  },
-  {
-   "career_ops_score": 3.9,
-   "band": "Maybe",
-   "title": "Senior Geospatial Engineer (Permanent AU Dayshift, Remote/WFH Philippines)",
-   "company": "Scale-X Solutions",
-   "country": "Philippines",
-   "location": "Asia: Philippines",
-   "category": "Remote",
-   "archetype": "GIS / Remote Sensing Consultant",
-   "red_flags": "",
-   "detail": "Geo / EO / Water",
-   "url": "https://himalayas.app/companies/scale-x-solutions/jobs"
-  },
-  {
-   "career_ops_score": 3.9,
-   "band": "Maybe",
-   "title": "Senior Geospatial Consultant (FME)",
-   "company": "VertiGIS Group",
-   "country": "",
-   "location": "Unclear - check",
-   "category": "Remote",
-   "archetype": "GIS / Remote Sensing Consultant",
-   "red_flags": "",
-   "detail": "Geo / EO / Water",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/vertigis-group/remote-senior-geospatial-consultant-fme-cambridge-475456"
-  },
-  {
-   "career_ops_score": 3.9,
-   "band": "Maybe",
-   "title": "Geospatial Specialist",
-   "company": "Propeller",
-   "country": "Philippines",
-   "location": "Asia: Philippines",
-   "category": "Remote",
-   "archetype": "GIS / Remote Sensing Consultant",
-   "red_flags": "",
-   "detail": "Geo / EO / Water",
-   "url": "https://himalayas.app/companies/propeller/jobs"
-  },
-  {
-   "career_ops_score": 3.9,
-   "band": "Maybe",
-   "title": "Business Development Manager - ITES Geospatial",
-   "company": "FB Veritas TechP",
-   "country": "India",
-   "location": "Asia: Remote, India",
-   "category": "Remote",
-   "archetype": "GIS / Remote Sensing Consultant",
-   "red_flags": "",
-   "detail": "Geo / EO / Water",
-   "url": "https://in.indeed.com/viewjob?jk=ebf5b04d6ca86497"
-  },
-  {
-   "career_ops_score": 3.9,
-   "band": "Maybe",
-   "title": "GIS Lead (ArcGIS Enterprise)",
-   "company": "Scidecs Pvt Ltd",
-   "country": "India",
-   "location": "Asia: Remote, India",
-   "category": "Remote",
-   "archetype": "GIS / Remote Sensing Consultant",
-   "red_flags": "",
-   "detail": "Geo / EO / Water",
-   "url": "https://in.indeed.com/viewjob?jk=f4f22051a08503ea"
-  },
-  {
-   "career_ops_score": 3.9,
-   "band": "Maybe",
-   "title": "Remote Sensing Operations Technician/Specialist",
-   "company": "GHGSAT",
-   "country": "Australia",
-   "location": "Oceania: Australia",
-   "category": "Remote",
-   "archetype": "GIS / Remote Sensing Consultant",
-   "red_flags": "",
-   "detail": "Geo / EO / Water",
-   "url": "https://himalayas.app/companies/ghgsat/jobs"
-  },
-  {
-   "career_ops_score": 3.9,
-   "band": "Maybe",
-   "title": "GIS Engineer",
-   "company": "SkySpecs",
-   "country": "India",
-   "location": "Asia: India",
-   "category": "Remote",
-   "archetype": "GIS / Remote Sensing Consultant",
-   "red_flags": "",
-   "detail": "Geo / EO / Water",
-   "url": "https://himalayas.app/companies/skyspecs/jobs"
-  },
-  {
-   "career_ops_score": 3.9,
-   "band": "Maybe",
-   "title": "Solution Architect (Java / GIS Platforms)",
-   "company": "Scidecs Pvt Ltd",
-   "country": "India",
-   "location": "Asia: Remote, India",
-   "category": "Remote",
-   "archetype": "GIS / Remote Sensing Consultant",
-   "red_flags": "",
-   "detail": "Geo / EO / Water",
-   "url": "https://in.indeed.com/viewjob?jk=b6a2fe3a9b694ce0"
-  },
-  {
-   "career_ops_score": 3.9,
-   "band": "Maybe",
-   "title": "Hydraulic Physical Modelling Expert - Sri-Lanka Dam (Remote Work)",
-   "company": "Egis Group",
-   "country": "Philippines",
-   "location": "Asia: Philippines",
-   "category": "Remote",
-   "archetype": "Hydrologist / Hydrogeologist / Water Resources Specialist",
-   "red_flags": "",
-   "detail": "Data / ML / Analytics",
-   "url": "https://himalayas.app/companies/egis-group/jobs"
-  },
-  {
-   "career_ops_score": 3.9,
-   "band": "Maybe",
-   "title": "GIS-Fachkraft in Rahmen der Elternzeitvertretung",
-   "company": "Stadt Wuppertal",
-   "country": "Germany",
-   "location": "Europe: Wuppertal, NW, Germany",
-   "category": "Remote",
-   "archetype": "GIS / Remote Sensing Consultant",
-   "red_flags": "",
-   "detail": "Geo / EO / Water",
-   "url": "https://de.indeed.com/viewjob?jk=a57ad5f601b12303"
-  },
-  {
-   "career_ops_score": 3.0,
-   "band": "Maybe",
-   "title": "12859 - Early Career Researcher-Environmental Scientist-Coastal hazard",
-   "company": "CMCC Foundation",
-   "country": "Nigeria",
-   "location": "Africa: Nigeria",
-   "category": "Remote",
-   "archetype": "Environmental Consultant (water, EIA, environmental planning)",
-   "red_flags": "junior/graduate level (-0.5)",
-   "detail": "Environment / Climate / ESG",
-   "url": "https://himalayas.app/companies/cmcc-foundation/jobs"
-  }
- ]
+ "jobs": []
 }
