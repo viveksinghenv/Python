@@ -3,7 +3,7 @@
   "crawler": "consultancy",
   "ok": true,
   "exit_code": 0,
-  "minutes": 8.8,
+  "minutes": 8.3,
   "note": ""
  },
  {
@@ -31,14 +31,14 @@
   "crawler": "academic",
   "ok": true,
   "exit_code": 0,
-  "minutes": 6.6,
+  "minutes": 6.0,
   "note": ""
  },
  {
   "crawler": "faculty",
   "ok": true,
   "exit_code": 0,
-  "minutes": 8.6,
+  "minutes": 8.1,
   "note": ""
  },
  {
