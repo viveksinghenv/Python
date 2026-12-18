@@ -1,0 +1,286 @@
+{
+ "date": "2026-12-18",
+ "generated_ist": "2026-12-18 08:47",
+ "counts": {
+  "new_total": 82,
+  "apply_4plus": 6,
+  "maybe_3to4": 10,
+  "by_category": {
+   "Remote": 26,
+   "Consultancy": 19,
+   "Faculty (India)": 15,
+   "Academic": 10,
+   "India": 8,
+   "Ireland/EU": 2,
+   "CSIR/ISRO/PSU": 2
+  }
+ },
+ "run_status": [
+  {
+   "crawler": "consultancy",
+   "ok": true,
+   "exit_code": 0,
+   "minutes": 8.6,
+   "note": ""
+  },
+  {
+   "crawler": "eu",
+   "ok": true,
+   "exit_code": 0,
+   "minutes": 1.0,
+   "note": ""
+  },
+  {
+   "crawler": "india",
+   "ok": true,
+   "exit_code": 0,
+   "minutes": 1.3,
+   "note": ""
+  },
+  {
+   "crawler": "remote",
+   "ok": true,
+   "exit_code": 0,
+   "minutes": 4.9,
+   "note": ""
+  },
+  {
+   "crawler": "academic",
+   "ok": true,
+   "exit_code": 0,
+   "minutes": 9.3,
+   "note": ""
+  },
+  {
+   "crawler": "faculty",
+   "ok": true,
+   "exit_code": 0,
+   "minutes": 7.6,
+   "note": ""
+  },
+  {
+   "crawler": "csir_psu",
+   "ok": true,
+   "exit_code": 0,
+   "minutes": 7.9,
+   "note": ""
+  },
+  {
+   "crawler": "email",
+   "ok": true,
+   "exit_code": 0,
+   "minutes": 0.0,
+   "note": ""
+  }
+ ],
+ "jobs": [
+  {
+   "career_ops_score": 5.0,
+   "band": "Strong apply",
+   "title": "Principal Water Resources Engineer - Flooding",
+   "company": "AECOM",
+   "country": "",
+   "location": "Melbourne, VIC, au",
+   "category": "Consultancy",
+   "archetype": "Hydrologist / Hydrogeologist / Water Resources Specialist",
+   "red_flags": null,
+   "detail": "",
+   "url": "https://jobs.smartrecruiters.com/AECOM2/744000167586951"
+  },
+  {
+   "career_ops_score": 4.5,
+   "band": "Strong apply",
+   "title": "Groundwater Modeler",
+   "company": "EnSafe",
+   "country": "United States",
+   "location": "Jacksonville, FL; Tampa, FL; Memphis, TN; Nashville, TN; Knoxville, TN; Dallas, TX; Houston, TX; Bowling Green, KY; Cincinnati, OH",
+   "category": "Consultancy",
+   "archetype": "Hydrologist / Hydrogeologist / Water Resources Specialist",
+   "red_flags": "driving licence / own car (-0.5)",
+   "detail": "",
+   "url": "https://job-boards.greenhouse.io/ensafeinc/jobs/4556609009"
+  },
+  {
+   "career_ops_score": 4.2,
+   "band": "Apply",
+   "title": "Flood Forecasting Consultant",
+   "company": "Jacobs",
+   "country": "United Kingdom",
+   "location": "Birmingham, ENG, UK",
+   "category": "Consultancy",
+   "archetype": "Hydrologist / Hydrogeologist / Water Resources Specialist",
+   "red_flags": "chartership / PE licence mentioned (-0.3)",
+   "detail": "",
+   "url": "https://uk.indeed.com/viewjob?jk=b5a5b794c36ae7f5"
+  },
+  {
+   "career_ops_score": 4.0,
+   "band": "Apply",
+   "title": "Geospatial Consultant",
+   "company": "MDA",
+   "country": "Australia",
+   "location": "Perth, WA, Australia",
+   "category": "Consultancy",
+   "archetype": "GIS / Remote Sensing Consultant",
+   "red_flags": "55 years experience asked (-0.5)",
+   "detail": "",
+   "url": "https://au.indeed.com/viewjob?jk=fed2b124492d5d32"
+  },
+  {
+   "career_ops_score": 4.0,
+   "band": "Apply",
+   "title": "Environmental Scientist",
+   "company": "WSP",
+   "country": "Australia",
+   "location": "Sydney, NSW, Australia",
+   "category": "Consultancy",
+   "archetype": "Environmental Consultant (water, EIA, environmental planning)",
+   "red_flags": null,
+   "detail": "",
+   "url": "https://au.indeed.com/viewjob?jk=dc76a0a901130fe1"
+  },
+  {
+   "career_ops_score": 4.0,
+   "band": "Apply",
+   "title": "Environmental Impact Assessment (EIA)",
+   "company": "Enviro care India Pvt ltd",
+   "country": "India",
+   "location": "TN, India",
+   "category": "India",
+   "archetype": "Environmental Consultant (water, EIA, environmental planning)",
+   "red_flags": "",
+   "detail": "",
+   "url": "https://in.indeed.com/viewjob?jk=d4e165924fefe531"
+  },
+  {
+   "career_ops_score": 3.9,
+   "band": "Maybe",
+   "title": "(Afstudeer)stage GIS/GEO-ICT",
+   "company": "Sweco Nederland",
+   "country": "",
+   "location": "De Bilt, Utrecht, Nederland",
+   "category": "Consultancy",
+   "archetype": "GIS / Remote Sensing Consultant",
+   "red_flags": null,
+   "detail": "",
+   "url": "https://sweco.recruitee.com/o/afstudeerstage-gisgeo-ict"
+  },
+  {
+   "career_ops_score": 3.9,
+   "band": "Maybe",
+   "title": "GIS Analyst",
+   "company": "HAND IN HAND",
+   "country": "India",
+   "location": "TN, India",
+   "category": "India",
+   "archetype": "GIS / Remote Sensing Consultant",
+   "red_flags": "",
+   "detail": "",
+   "url": "https://in.indeed.com/viewjob?jk=7fdea7607de8c922"
+  },
+  {
+   "career_ops_score": 3.9,
+   "band": "Maybe",
+   "title": "AutoCAD / GIS Engineer (Mid-Level)",
+   "company": "Assystem",
+   "country": "India",
+   "location": "TS, India",
+   "category": "India",
+   "archetype": "GIS / Remote Sensing Consultant",
+   "red_flags": "",
+   "detail": "",
+   "url": "https://in.indeed.com/viewjob?jk=ea9b1735c4e5c970"
+  },
+  {
+   "career_ops_score": 3.9,
+   "band": "Maybe",
+   "title": "Water resources consultant",
+   "company": "SM Consultants",
+   "country": "India",
+   "location": "OR, India",
+   "category": "India",
+   "archetype": "Hydrologist / Hydrogeologist / Water Resources Specialist",
+   "red_flags": "",
+   "detail": "",
+   "url": "https://in.indeed.com/viewjob?jk=adf8d86888d92ebb"
+  },
+  {
+   "career_ops_score": 3.5,
+   "band": "Maybe",
+   "title": "Environmental Scientist - Environmental Impact Assessment and Approvals",
+   "company": "Jacobs",
+   "country": "Australia",
+   "location": "Perth, WA, Australia",
+   "category": "Consultancy",
+   "archetype": "Environmental Consultant (water, EIA, environmental planning)",
+   "red_flags": null,
+   "detail": "",
+   "url": "https://au.indeed.com/viewjob?jk=84636c9a0ee58edf"
+  },
+  {
+   "career_ops_score": 3.5,
+   "band": "Maybe",
+   "title": "Climate Change and Sustainability Solutions-SA/AVP",
+   "company": "Apex Group",
+   "country": "India",
+   "location": "MH, India",
+   "category": "India",
+   "archetype": "Environmental Consultant (water, EIA, environmental planning)",
+   "red_flags": "",
+   "detail": "",
+   "url": "https://in.indeed.com/viewjob?jk=b19ca4e4bce2cc15"
+  },
+  {
+   "career_ops_score": 3.5,
+   "band": "Maybe",
+   "title": "Faculty Positions in Climate Science and Environmental Science",
+   "company": "Azim Premji University",
+   "country": "India",
+   "location": "https://azimpremjiuniversity.edu.in/jobs/faculty-positions-in-financial-management",
+   "category": "Faculty (India)",
+   "archetype": "Environmental Consultant (water, EIA, environmental planning)",
+   "red_flags": "",
+   "detail": "no date found",
+   "url": "https://azimpremjiuniversity.edu.in/jobs/faculty-positions-in-climate-science-and-environmental-science"
+  },
+  {
+   "career_ops_score": 3.5,
+   "band": "Maybe",
+   "title": "Environmental Engineer",
+   "company": "Binni Construction Pvt Ltd",
+   "country": "India",
+   "location": "AS, India",
+   "category": "India",
+   "archetype": "Environmental Consultant (water, EIA, environmental planning)",
+   "red_flags": "",
+   "detail": "",
+   "url": "https://in.indeed.com/viewjob?jk=639198beb79b2b0a"
+  },
+  {
+   "career_ops_score": 3.4,
+   "band": "Maybe",
+   "title": "1-year postdoc on Modelling biodiversity with remote sensing",
+   "company": "Aarhus University (AU)",
+   "country": "",
+   "location": "Aarhus, Midtjylland (DK)",
+   "category": "Academic",
+   "archetype": "GIS / Remote Sensing Consultant",
+   "red_flags": "",
+   "detail": "",
+   "url": "https://www.nature.com/naturecareers/job/12867859/1-year-postdoc-on-modelling-biodiversity-with-remote-sensing/"
+  },
+  {
+   "career_ops_score": 3.0,
+   "band": "Maybe",
+   "title": "Senior/Associate Environmental Consultant or Planning Professional",
+   "company": "Jacobs",
+   "country": "Australia",
+   "location": "Brisbane, QLD, Australia",
+   "category": "Consultancy",
+   "archetype": "Environmental Consultant (water, EIA, environmental planning)",
+   "red_flags": "15 years experience asked (-0.5)",
+   "detail": "",
+   "url": "https://au.indeed.com/viewjob?jk=7293379b6496f111"
+  }
+ ]
+}
