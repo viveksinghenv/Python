@@ -3,49 +3,49 @@
   "crawler": "consultancy",
   "ok": true,
   "exit_code": 0,
-  "minutes": 8.6,
+  "minutes": 8.3,
   "note": ""
  },
  {
   "crawler": "eu",
   "ok": true,
   "exit_code": 0,
-  "minutes": 1.0,
+  "minutes": 1.1,
   "note": ""
  },
  {
   "crawler": "india",
   "ok": true,
   "exit_code": 0,
-  "minutes": 1.3,
+  "minutes": 1.5,
   "note": ""
  },
  {
   "crawler": "remote",
   "ok": true,
   "exit_code": 0,
-  "minutes": 4.9,
+  "minutes": 5.0,
   "note": ""
  },
  {
   "crawler": "academic",
   "ok": true,
   "exit_code": 0,
-  "minutes": 9.3,
+  "minutes": 10.6,
   "note": ""
  },
  {
   "crawler": "faculty",
   "ok": true,
   "exit_code": 0,
-  "minutes": 7.6,
+  "minutes": 7.8,
   "note": ""
  },
  {
   "crawler": "csir_psu",
   "ok": true,
   "exit_code": 0,
-  "minutes": 7.9,
+  "minutes": 10.3,
   "note": ""
  },
  {
