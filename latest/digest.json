@@ -1,18 +1,17 @@
 {
- "date": "2026-12-19",
- "generated_ist": "2026-12-19 08:42",
+ "date": "2026-12-20",
+ "generated_ist": "2026-12-20 08:24",
  "counts": {
-  "new_total": 73,
-  "apply_4plus": 3,
-  "maybe_3to4": 6,
+  "new_total": 86,
+  "apply_4plus": 2,
+  "maybe_3to4": 10,
   "by_category": {
-   "Remote": 29,
-   "Academic": 15,
-   "Faculty (India)": 9,
-   "Consultancy": 7,
-   "India": 5,
-   "CSIR/ISRO/PSU": 5,
-   "Ireland/EU": 3
+   "Remote": 26,
+   "Academic": 25,
+   "Ireland/EU": 25,
+   "Consultancy": 5,
+   "Faculty (India)": 3,
+   "India": 2
   }
  },
  "run_status": [
@@ -20,14 +19,14 @@
    "crawler": "consultancy",
    "ok": true,
    "exit_code": 0,
-   "minutes": 8.3,
+   "minutes": 8.5,
    "note": ""
   },
   {
    "crawler": "eu",
    "ok": true,
    "exit_code": 0,
-   "minutes": 1.1,
+   "minutes": 1.0,
    "note": ""
   },
   {
@@ -41,28 +40,28 @@
    "crawler": "remote",
    "ok": true,
    "exit_code": 0,
-   "minutes": 5.0,
+   "minutes": 4.6,
    "note": ""
   },
   {
    "crawler": "academic",
    "ok": true,
    "exit_code": 0,
-   "minutes": 10.6,
+   "minutes": 9.8,
    "note": ""
   },
   {
    "crawler": "faculty",
    "ok": true,
    "exit_code": 0,
-   "minutes": 7.8,
+   "minutes": 11.6,
    "note": ""
   },
   {
    "crawler": "csir_psu",
    "ok": true,
    "exit_code": 0,
-   "minutes": 10.3,
+   "minutes": 9.6,
    "note": ""
   },
   {
@@ -77,119 +76,158 @@
   {
    "career_ops_score": 4.5,
    "band": "Strong apply",
-   "title": "Engineer - Stormwater",
+   "title": "Candidate Engineer - Stormwater",
    "company": "AECOM",
    "country": "",
-   "location": "Centurion, Gauteng, za",
+   "location": "Bellville, CARL CRONJE DRIVE, za",
    "category": "Consultancy",
    "archetype": "Hydrologist / Hydrogeologist / Water Resources Specialist",
    "red_flags": null,
    "detail": "",
-   "url": "https://jobs.smartrecruiters.com/AECOM2/744000167842620"
+   "url": "https://jobs.smartrecruiters.com/AECOM2/744000167844430"
   },
   {
    "career_ops_score": 4.5,
    "band": "Strong apply",
-   "title": "Candidate Engineer - Stormwater",
-   "company": "AECOM",
-   "country": "",
-   "location": "Centurion, Gauteng, za",
-   "category": "Consultancy",
-   "archetype": "Hydrologist / Hydrogeologist / Water Resources Specialist",
-   "red_flags": null,
-   "detail": "",
-   "url": "https://jobs.smartrecruiters.com/AECOM2/744000167845079"
-  },
-  {
-   "career_ops_score": 4.2,
-   "band": "Apply",
-   "title": "Senior Flood Risk & Business Case Consultant",
-   "company": "Arcadis",
-   "country": "United Kingdom",
-   "location": "Leeds, ENG, UK",
-   "category": "Consultancy",
-   "archetype": "Hydrologist / Hydrogeologist / Water Resources Specialist",
-   "red_flags": "chartership / PE licence mentioned (-0.3)",
-   "detail": "",
-   "url": "https://uk.indeed.com/viewjob?jk=e663ebad26d755d3"
-  },
-  {
-   "career_ops_score": 3.9,
-   "band": "Maybe",
-   "title": "GIS Developer / Systems Analyst (ESRI ArcGIS)",
-   "company": "TekisHub Consulting Services",
-   "country": "Singapore",
-   "location": "Singapore, S00, Singapore",
-   "category": "Consultancy",
-   "archetype": "GIS / Remote Sensing Consultant",
-   "red_flags": null,
-   "detail": "",
-   "url": "https://sg.indeed.com/viewjob?jk=6b21e05cd870bdf0"
-  },
-  {
-   "career_ops_score": 3.9,
-   "band": "Maybe",
-   "title": "Senior Technical Consultant, Water Engineer",
-   "company": "Worley",
-   "country": "India",
-   "location": "MH, India",
-   "category": "India",
-   "archetype": "Hydrologist / Hydrogeologist / Water Resources Specialist",
-   "red_flags": "",
-   "detail": "",
-   "url": "https://in.indeed.com/viewjob?jk=a1831365336ad7cd"
-  },
-  {
-   "career_ops_score": 3.9,
-   "band": "Maybe",
-   "title": "Assistant Professor Hydrogeology",
-   "company": "",
-   "country": "United States",
-   "location": "",
+   "title": "Postdoctoral researcher in hydrogeology and aquatic geochemistry",
+   "company": "Christian-Albrechts-Universit\u00e4t zu Kiel | Kiel University",
+   "country": "Germany",
+   "location": "Kiel, Schleswig-Holstein (DE)",
    "category": "Academic",
    "archetype": "Hydrologist / Hydrogeologist / Water Resources Specialist",
    "red_flags": "",
    "detail": "",
-   "url": "https://www.higheredjobs.com/search/details.cfm?JobCode=179646229&Title=Assistant%20Professor%20Hydrogeology"
+   "url": "https://findajob.agu.org/job/8029403/postdoctoral-researcher-in-hydrogeology-and-aquatic-geochemistry/?LinkSource=PromotedJob"
   },
   {
    "career_ops_score": 3.9,
    "band": "Maybe",
-   "title": "GIS Expert",
-   "company": "Urja Pravah Hospitality",
-   "country": "India",
-   "location": "MH, India",
-   "category": "India",
+   "title": "Research Associate (Geospatial Data Scientist)",
+   "company": "Woodwell Climate Research Center",
+   "country": "United States",
+   "location": "Falmouth, Massachusetts",
+   "category": "Academic",
    "archetype": "GIS / Remote Sensing Consultant",
    "red_flags": "",
    "detail": "",
-   "url": "https://in.indeed.com/viewjob?jk=b3b164e1dd10ac28"
+   "url": "https://findajob.agu.org/job/8029579/research-associate-geospatial-data-scientist-/"
   },
   {
    "career_ops_score": 3.9,
    "band": "Maybe",
-   "title": "Principal Technical Consultant, Water Engineer",
-   "company": "Worley",
-   "country": "India",
-   "location": "MH, India",
-   "category": "India",
+   "title": "Assistant Professor in Satellite Remote Sensing of Ecosystems",
+   "company": "The University of Alabama in Huntsville Atmospheric and Earth Science",
+   "country": "United States",
+   "location": "Huntsville, Alabama (US)",
+   "category": "Academic",
+   "archetype": "GIS / Remote Sensing Consultant",
+   "red_flags": "",
+   "detail": "",
+   "url": "https://findajob.agu.org/job/8029038/assistant-professor-in-satellite-remote-sensing-of-ecosystems/"
+  },
+  {
+   "career_ops_score": 3.9,
+   "band": "Maybe",
+   "title": "Faculty Position in Terrestrial Remote Sensing",
+   "company": "UMCES App Lab",
+   "country": "United States",
+   "location": "Frostburg, Maryland",
+   "category": "Academic",
+   "archetype": "GIS / Remote Sensing Consultant",
+   "red_flags": "",
+   "detail": "",
+   "url": "https://findajob.agu.org/job/8029303/faculty-position-in-terrestrial-remote-sensing/?LinkSource=PremiumListing"
+  },
+  {
+   "career_ops_score": 3.9,
+   "band": "Maybe",
+   "title": "Post-Doctoral Fellowship: Urban Hydrology Modeling",
+   "company": "Department of Geography & Environmental Systems, University of Maryland Baltimore County (UMBC)",
+   "country": "United States",
+   "location": "Baltimore, Maryland (US)",
+   "category": "Academic",
    "archetype": "Hydrologist / Hydrogeologist / Water Resources Specialist",
    "red_flags": "",
    "detail": "",
-   "url": "https://in.indeed.com/viewjob?jk=072e57fc2f13f122"
+   "url": "https://findajob.agu.org/job/8029393/post-doctoral-fellowship-urban-hydrology-modeling/?LinkSource=PremiumListing"
+  },
+  {
+   "career_ops_score": 3.9,
+   "band": "Maybe",
+   "title": "Geospatial Analyst",
+   "company": "Meridia Land",
+   "country": "Indonesia",
+   "location": "Asia: Indonesia",
+   "category": "Remote",
+   "archetype": "GIS / Remote Sensing Consultant",
+   "red_flags": "",
+   "detail": "Geo / EO / Water",
+   "url": "https://himalayas.app/companies/meridia-land/jobs"
+  },
+  {
+   "career_ops_score": 3.9,
+   "band": "Maybe",
+   "title": "Postdoc in AI/generative AI for Earth observation and decision support",
+   "company": "",
+   "country": "",
+   "location": "",
+   "category": "Ireland/EU",
+   "archetype": "GIS / Remote Sensing Consultant",
+   "red_flags": "",
+   "detail": "",
+   "url": "https://euraxess.ec.europa.eu/jobs/488895"
   },
   {
    "career_ops_score": 3.5,
    "band": "Maybe",
    "title": "Head of Product Management - GIS and Spatial Solutions",
-   "company": "NEC Corporation",
+   "company": "NECSWS",
    "country": "United Kingdom",
-   "location": "Europe: Remote, UK",
+   "location": "Europe: United Kingdom",
    "category": "Remote",
    "archetype": "GIS / Remote Sensing Consultant",
    "red_flags": "Director/VP/Head level (-1.0)",
    "detail": "Geo / EO / Water",
-   "url": "https://uk.indeed.com/viewjob?jk=ae438057e472f434"
+   "url": "https://himalayas.app/companies/necsws/jobs"
+  },
+  {
+   "career_ops_score": 3.5,
+   "band": "Maybe",
+   "title": "Assistant/Associate Professor, Environmental Science and Policy at the Water-Energy-Food Nexus",
+   "company": "Cal Poly - Natural Resources Management and Environmental Sciences Department",
+   "country": "United States",
+   "location": "Cal Poly, San Luis Obispo, CA",
+   "category": "Academic",
+   "archetype": "Environmental Consultant (water, EIA, environmental planning)",
+   "red_flags": "",
+   "detail": "",
+   "url": "https://findajob.agu.org/job/8029424/assistant-associate-professor-environmental-science-and-policy-at-the-water-energy-food-nexus/"
+  },
+  {
+   "career_ops_score": 3.5,
+   "band": "Maybe",
+   "title": "Geologic Hydrogen Postdoctoral Scholar",
+   "company": "Lawrence Berkeley National Laboratory",
+   "country": "United States",
+   "location": "Berkeley, California (US)",
+   "category": "Academic",
+   "archetype": "Research Scientist / Postdoc (hydrology, geospatial, climate)",
+   "red_flags": "",
+   "detail": "",
+   "url": "https://findajob.agu.org/job/8029478/geologic-hydrogen-postdoctoral-scholar/"
+  },
+  {
+   "career_ops_score": 3.4,
+   "band": "Maybe",
+   "title": "Assistant Professor of Marine/Coastal Remote Sensing",
+   "company": "LSU",
+   "country": "United States",
+   "location": "Baton Rouge, Louisiana",
+   "category": "Academic",
+   "archetype": "GIS / Remote Sensing Consultant",
+   "red_flags": "",
+   "detail": "",
+   "url": "https://findajob.agu.org/job/8029147/assistant-professor-of-marine-coastal-remote-sensing/"
   }
  ]
 }
