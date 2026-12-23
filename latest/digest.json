@@ -1,17 +1,18 @@
 {
- "date": "2026-12-22",
- "generated_ist": "2026-12-22 10:16",
+ "date": "2026-12-23",
+ "generated_ist": "2026-12-23 09:44",
  "counts": {
-  "new_total": 73,
-  "apply_4plus": 4,
-  "maybe_3to4": 7,
+  "new_total": 80,
+  "apply_4plus": 6,
+  "maybe_3to4": 8,
   "by_category": {
-   "Remote": 24,
-   "Ireland/EU": 13,
-   "Consultancy": 13,
-   "Academic": 10,
-   "Faculty (India)": 9,
-   "India": 4
+   "Consultancy": 29,
+   "Remote": 20,
+   "Academic": 14,
+   "Ireland/EU": 6,
+   "India": 4,
+   "CSIR/ISRO/PSU": 4,
+   "Faculty (India)": 3
   }
  },
  "run_status": [
@@ -19,49 +20,49 @@
    "crawler": "consultancy",
    "ok": true,
    "exit_code": 0,
-   "minutes": 8.3,
+   "minutes": 8.2,
    "note": ""
   },
   {
    "crawler": "eu",
    "ok": true,
    "exit_code": 0,
-   "minutes": 1.1,
+   "minutes": 0.7,
    "note": ""
   },
   {
    "crawler": "india",
    "ok": true,
    "exit_code": 0,
-   "minutes": 1.4,
+   "minutes": 1.3,
    "note": ""
   },
   {
    "crawler": "remote",
    "ok": true,
    "exit_code": 0,
-   "minutes": 4.9,
+   "minutes": 4.6,
    "note": ""
   },
   {
    "crawler": "academic",
    "ok": true,
    "exit_code": 0,
-   "minutes": 10.1,
+   "minutes": 9.6,
    "note": ""
   },
   {
    "crawler": "faculty",
    "ok": true,
    "exit_code": 0,
-   "minutes": 8.3,
+   "minutes": 9.3,
    "note": ""
   },
   {
    "crawler": "csir_psu",
    "ok": true,
    "exit_code": 0,
-   "minutes": 8.4,
+   "minutes": 10.7,
    "note": ""
   },
   {
@@ -74,30 +75,56 @@
  ],
  "jobs": [
   {
-   "career_ops_score": 5.0,
+   "career_ops_score": 4.7,
    "band": "Strong apply",
-   "title": "adjunct; Unit: Department of Hydrology and Climatology, Institute of Earth and Environmental Sciences, Faculty of Earth Sciences and Spatial Management",
-   "company": "",
-   "country": "Poland",
-   "location": "",
-   "category": "Academic",
+   "title": "Engineer to Senior Engineer - Hydrologic & Hydraulic Modeling (Water)",
+   "company": "AECOM",
+   "country": "",
+   "location": "Bengaluru, KA, in",
+   "category": "Consultancy",
    "archetype": "Hydrologist / Hydrogeologist / Water Resources Specialist",
-   "red_flags": "",
-   "detail": "15th January 2027",
-   "url": "https://euraxess.ec.europa.eu/jobs/487633"
+   "red_flags": "chartership / PE licence mentioned (-0.3)",
+   "detail": "",
+   "url": "https://jobs.smartrecruiters.com/AECOM2/744000168451079"
   },
   {
    "career_ops_score": 4.5,
    "band": "Strong apply",
-   "title": "Hydrological modelling under scenarios of changing rainfall regimes, with applications to the Brenta and Tagliamento rivers",
-   "company": "",
+   "title": "Principal Flood Modeller",
+   "company": "AECOM",
    "country": "",
-   "location": "",
-   "category": "Ireland/EU",
+   "location": "Manchester, gb",
+   "category": "Consultancy",
    "archetype": "Hydrologist / Hydrogeologist / Water Resources Specialist",
-   "red_flags": "",
+   "red_flags": null,
    "detail": "",
-   "url": "https://euraxess.ec.europa.eu/jobs/486741"
+   "url": "https://jobs.smartrecruiters.com/AECOM2/744000168536609"
+  },
+  {
+   "career_ops_score": 4.5,
+   "band": "Strong apply",
+   "title": "Transportation Planner I/GIS Specialist",
+   "company": "AECOM",
+   "country": "United States",
+   "location": "Franklin, TN, us",
+   "category": "Consultancy",
+   "archetype": "GIS / Remote Sensing Consultant",
+   "red_flags": null,
+   "detail": "",
+   "url": "https://jobs.smartrecruiters.com/AECOM2/744000168565890"
+  },
+  {
+   "career_ops_score": 4.5,
+   "band": "Strong apply",
+   "title": "Senior Drainage & Water Treatment Engineer (Tunnel Specialist)",
+   "company": "Egis Group",
+   "country": "",
+   "location": "Sydney, NSW, au",
+   "category": "Consultancy",
+   "archetype": "Hydrologist / Hydrogeologist / Water Resources Specialist",
+   "red_flags": null,
+   "detail": "",
+   "url": "https://jobs.smartrecruiters.com/EgisGroup/744000168675529"
   },
   {
    "career_ops_score": 4.5,
@@ -105,116 +132,129 @@
    "title": "Quantitative Hydrogeologist / Groundwater Modeller",
    "company": "INTERA Incorporated",
    "country": "United Kingdom",
-   "location": "Europe: London, ENG, UK",
+   "location": "Europe: United Kingdom",
    "category": "Remote",
    "archetype": "Hydrologist / Hydrogeologist / Water Resources Specialist",
    "red_flags": "",
    "detail": "Geo / EO / Water",
-   "url": "https://uk.indeed.com/viewjob?jk=aa682f79b52a8bdb"
+   "url": "https://himalayas.app/companies/intera-incorporated/jobs"
   },
   {
-   "career_ops_score": 4.2,
+   "career_ops_score": 4.0,
    "band": "Apply",
-   "title": "Consultant, Hydrology",
-   "company": "WSP",
+   "title": "Environmental Impact Assessment (EIA) Trainer",
+   "company": "SkillDZire Technologies Pvt Ltd",
    "country": "India",
-   "location": "UP, India",
-   "category": "Consultancy",
-   "archetype": "Hydrologist / Hydrogeologist / Water Resources Specialist",
-   "red_flags": "chartership / PE licence mentioned (-0.3)",
-   "detail": "",
-   "url": "https://in.indeed.com/viewjob?jk=7480a43c27d5f5f4"
-  },
-  {
-   "career_ops_score": 3.9,
-   "band": "Maybe",
-   "title": "Hydraulic Modeller",
-   "company": "AtkinsR\u00e9alis",
-   "country": "Ireland",
-   "location": "Dublin, D, Ireland",
-   "category": "Consultancy",
-   "archetype": "Hydrologist / Hydrogeologist / Water Resources Specialist",
-   "red_flags": null,
-   "detail": "",
-   "url": "https://ie.indeed.com/viewjob?jk=636f13f601b0d62e"
-  },
-  {
-   "career_ops_score": 3.9,
-   "band": "Skip",
-   "title": "Senior Stormwater Engineer / Team Lead",
-   "company": "AECOM",
-   "country": "United States",
-   "location": "Arlington, VA, us",
-   "category": "Consultancy",
-   "archetype": "Hydrologist / Hydrogeologist / Water Resources Specialist",
-   "red_flags": "security clearance / citizenship required (hard stop)",
-   "detail": "",
-   "url": "https://jobs.smartrecruiters.com/AECOM2/744000168280564"
-  },
-  {
-   "career_ops_score": 3.9,
-   "band": "Maybe",
-   "title": "Post Doctoral Scholar - Robotics and Geospatial AI",
-   "company": "",
-   "country": "United States",
-   "location": "",
-   "category": "Academic",
-   "archetype": "GIS / Remote Sensing Consultant",
+   "location": "Asia: Remote, India",
+   "category": "Remote",
+   "archetype": "Environmental Consultant (water, EIA, environmental planning)",
    "red_flags": "",
-   "detail": "",
-   "url": "https://www.higheredjobs.com/search/details.cfm?JobCode=179647923&Title=Post%20Doctoral%20Scholar%20%2D%20Robotics%20and%20Geospatial%20AI"
+   "detail": "Environment / Climate / ESG",
+   "url": "https://in.indeed.com/viewjob?jk=1751fe20e98e5239"
   },
   {
    "career_ops_score": 3.9,
    "band": "Maybe",
-   "title": "GIS Executive",
-   "company": "Global Business Solutions",
+   "title": "Geospatial Analyst",
+   "company": "Lloyd's List Intelligence",
    "country": "India",
-   "location": "WB, India",
+   "location": "TN, India",
    "category": "India",
    "archetype": "GIS / Remote Sensing Consultant",
    "red_flags": "",
    "detail": "",
-   "url": "https://in.indeed.com/viewjob?jk=c30746f6481d713d"
+   "url": "https://in.indeed.com/viewjob?jk=afd9923b5dcbaef4"
   },
   {
    "career_ops_score": 3.5,
    "band": "Maybe",
-   "title": "Senior Environmental Consultant",
-   "company": "WSP",
+   "title": "Sustainability and Climate Risk - Analyst",
+   "company": "UBS",
    "country": "India",
    "location": "MH, India",
    "category": "India",
    "archetype": "Environmental Consultant (water, EIA, environmental planning)",
    "red_flags": "",
    "detail": "",
-   "url": "https://in.indeed.com/viewjob?jk=2a09f622cb3aa910"
+   "url": "https://in.indeed.com/viewjob?jk=16dbc5dc33790c0e"
   },
   {
    "career_ops_score": 3.5,
    "band": "Maybe",
-   "title": "Assistant Professor at the Department of Ecology and Environmental Sciences in the field of study No. 7 \u2013 Ecological and Environmental Sciences",
+   "title": "Postdoctoral Researcher - Civil and Environmental Engineering",
    "company": "",
-   "country": "",
+   "country": "United States",
    "location": "",
-   "category": "Ireland/EU",
+   "category": "Academic",
    "archetype": "Environmental Consultant (water, EIA, environmental planning)",
    "red_flags": "",
    "detail": "",
-   "url": "https://euraxess.ec.europa.eu/jobs/489285"
+   "url": "https://www.higheredjobs.com/search/details.cfm?JobCode=179648961&Title=Postdoctoral%20Researcher%20%2D%20Civil%20and%20Environmental%20Engineering"
   },
   {
-   "career_ops_score": 3.5,
+   "career_ops_score": 3.4,
    "band": "Maybe",
-   "title": "Strategic Environmental Consultant",
-   "company": "AECOM",
-   "country": "",
-   "location": "Den Haag, nl",
+   "title": "ARC_AIR - Postdoctoral Position in Earth Observation, AI, and Territorial Sustainability",
+   "company": "MOHAMMED VI POLYTECHNIC UNIVERSITY",
+   "country": "Morocco",
+   "location": "Benguerir, Morocco (MA)",
+   "category": "Academic",
+   "archetype": "GIS / Remote Sensing Consultant",
+   "red_flags": "",
+   "detail": "",
+   "url": "https://www.timeshighereducation.com/unijobs/listing/418935/arc_air-postdoctoral-position-in-earth-observation-ai-and-territorial-sustainability/?LinkSource=PremiumListing"
+  },
+  {
+   "career_ops_score": 3.2,
+   "band": "Maybe",
+   "title": "Senior Environmental Consultant",
+   "company": "WSP",
+   "country": "India",
+   "location": "MH, India",
    "category": "Consultancy",
    "archetype": "Environmental Consultant (water, EIA, environmental planning)",
-   "red_flags": null,
+   "red_flags": "chartership / PE licence mentioned (-0.3)",
    "detail": "",
-   "url": "https://jobs.smartrecruiters.com/AECOM2/744000168246875"
+   "url": "https://in.indeed.com/viewjob?jk=2a09f622cb3aa910"
+  },
+  {
+   "career_ops_score": 3.2,
+   "band": "Maybe",
+   "title": "Principal Flood Risk Consultant",
+   "company": "Egis Group",
+   "country": "United Kingdom",
+   "location": "Bristol, England, gb",
+   "category": "Consultancy",
+   "archetype": "Hydrologist / Hydrogeologist / Water Resources Specialist",
+   "red_flags": "no visa sponsorship (-1.0); chartership / PE licence mentioned (-0.3)",
+   "detail": "",
+   "url": "https://jobs.smartrecruiters.com/EgisGroup/744000168484475"
+  },
+  {
+   "career_ops_score": 3.0,
+   "band": "Maybe",
+   "title": "International Consultant-Environmental Heath and Climate Change",
+   "company": "World Health Organization",
+   "country": "India",
+   "location": "DL, India",
+   "category": "Consultancy",
+   "archetype": "Environmental Consultant (water, EIA, environmental planning)",
+   "red_flags": "10 years experience asked (-0.5)",
+   "detail": "",
+   "url": "https://in.indeed.com/viewjob?jk=f18969abd517a08e"
+  },
+  {
+   "career_ops_score": 3.0,
+   "band": "Maybe",
+   "title": "Climate Adaptation - Analyst",
+   "company": "ISS STOXX",
+   "country": "India",
+   "location": "MH, India",
+   "category": "India",
+   "archetype": "Climate Risk / Geospatial Data Scientist",
+   "red_flags": "",
+   "detail": "",
+   "url": "https://in.indeed.com/viewjob?jk=4b59e85a9281151e"
   }
  ]
 }
