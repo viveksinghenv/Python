@@ -1,0 +1,246 @@
+{
+ "date": "2026-12-24",
+ "generated_ist": "2026-12-24 09:50",
+ "counts": {
+  "new_total": 62,
+  "apply_4plus": 5,
+  "maybe_3to4": 8,
+  "by_category": {
+   "Remote": 22,
+   "Consultancy": 16,
+   "Academic": 14,
+   "Faculty (India)": 4,
+   "CSIR/ISRO/PSU": 4,
+   "India": 2
+  }
+ },
+ "run_status": [
+  {
+   "crawler": "consultancy",
+   "ok": true,
+   "exit_code": 0,
+   "minutes": 8.5,
+   "note": ""
+  },
+  {
+   "crawler": "eu",
+   "ok": true,
+   "exit_code": 0,
+   "minutes": 0.6,
+   "note": ""
+  },
+  {
+   "crawler": "india",
+   "ok": true,
+   "exit_code": 0,
+   "minutes": 1.5,
+   "note": ""
+  },
+  {
+   "crawler": "remote",
+   "ok": true,
+   "exit_code": 0,
+   "minutes": 5.0,
+   "note": ""
+  },
+  {
+   "crawler": "academic",
+   "ok": true,
+   "exit_code": 0,
+   "minutes": 9.7,
+   "note": ""
+  },
+  {
+   "crawler": "faculty",
+   "ok": true,
+   "exit_code": 0,
+   "minutes": 10.6,
+   "note": ""
+  },
+  {
+   "crawler": "csir_psu",
+   "ok": true,
+   "exit_code": 0,
+   "minutes": 9.1,
+   "note": ""
+  },
+  {
+   "crawler": "email",
+   "ok": true,
+   "exit_code": 0,
+   "minutes": 0.0,
+   "note": ""
+  }
+ ],
+ "jobs": [
+  {
+   "career_ops_score": 5.0,
+   "band": "Strong apply",
+   "title": "Intermediate Water Resources Engineer (Track Drainage Engineer)",
+   "company": "Egis Group",
+   "country": "Canada",
+   "location": "Hamilton, ON, ca",
+   "category": "Consultancy",
+   "archetype": "Hydrologist / Hydrogeologist / Water Resources Specialist",
+   "red_flags": null,
+   "detail": "",
+   "url": "https://jobs.smartrecruiters.com/EgisGroup/744000168787569"
+  },
+  {
+   "career_ops_score": 4.5,
+   "band": "Skip",
+   "title": "Senior Hydrology and Hydraulics (H&H) Dams Engineer",
+   "company": "AECOM",
+   "country": "United States",
+   "location": "Germantown, MD, us",
+   "category": "Consultancy",
+   "archetype": "Hydrologist / Hydrogeologist / Water Resources Specialist",
+   "red_flags": "security clearance / citizenship required (hard stop)",
+   "detail": "",
+   "url": "https://jobs.smartrecruiters.com/AECOM2/744000168814247"
+  },
+  {
+   "career_ops_score": 4.2,
+   "band": "Apply",
+   "title": "Principal Water Resources Engineer",
+   "company": "AECOM",
+   "country": "United States",
+   "location": "Seattle, WA, us",
+   "category": "Consultancy",
+   "archetype": "Hydrologist / Hydrogeologist / Water Resources Specialist",
+   "red_flags": "10+ years experience asked (-0.5); chartership / PE licence mentioned (-0.3)",
+   "detail": "",
+   "url": "https://jobs.smartrecruiters.com/AECOM2/744000168800729"
+  },
+  {
+   "career_ops_score": 4.0,
+   "band": "Apply",
+   "title": "Principal Environmental Impact Assessment (EIA) & Consents",
+   "company": "Egis Group",
+   "country": "United Kingdom",
+   "location": "Manchester, England, gb",
+   "category": "Consultancy",
+   "archetype": "Environmental Consultant (water, EIA, environmental planning)",
+   "red_flags": null,
+   "detail": "",
+   "url": "https://jobs.smartrecruiters.com/EgisGroup/744000168710650"
+  },
+  {
+   "career_ops_score": 4.0,
+   "band": "Apply",
+   "title": "Senior Environmental Impact Assessment (EIA) & Consents",
+   "company": "Egis Group",
+   "country": "United Kingdom",
+   "location": "London, England, gb",
+   "category": "Consultancy",
+   "archetype": "Environmental Consultant (water, EIA, environmental planning)",
+   "red_flags": null,
+   "detail": "",
+   "url": "https://jobs.smartrecruiters.com/EgisGroup/744000168710140"
+  },
+  {
+   "career_ops_score": 3.9,
+   "band": "Maybe",
+   "title": "Lead Water Resource Management",
+   "company": "NON PROFIT ORGANIZATIONS",
+   "country": "India",
+   "location": "MH, India",
+   "category": "India",
+   "archetype": "Hydrologist / Hydrogeologist / Water Resources Specialist",
+   "red_flags": "",
+   "detail": "",
+   "url": "https://in.indeed.com/viewjob?jk=5633186a79816c34"
+  },
+  {
+   "career_ops_score": 3.9,
+   "band": "Maybe",
+   "title": "GIS Executive (Geographic Information System)",
+   "company": "Amiha Agro",
+   "country": "India",
+   "location": "GJ, India",
+   "category": "India",
+   "archetype": "GIS / Remote Sensing Consultant",
+   "red_flags": "",
+   "detail": "",
+   "url": "https://in.indeed.com/viewjob?jk=f5a974ea98aeccaf"
+  },
+  {
+   "career_ops_score": 3.9,
+   "band": "Maybe",
+   "title": "Mitarbeiter:in GIS in Teilzeit (30 Std./Woche)",
+   "company": "Orr\u00f6n Energieprojekte GmbH",
+   "country": "Germany",
+   "location": "Europe: Berlin, BE, Germany",
+   "category": "Remote",
+   "archetype": "GIS / Remote Sensing Consultant",
+   "red_flags": "",
+   "detail": "Geo / EO / Water",
+   "url": "https://de.indeed.com/viewjob?jk=9e9596f5065984f6"
+  },
+  {
+   "career_ops_score": 3.9,
+   "band": "Maybe",
+   "title": "CRSA - Postdoctoral Researcher in Isotope-Enabled Ecohydrological Modeling in Morocco",
+   "company": "MOHAMMED VI POLYTECHNIC UNIVERSITY",
+   "country": "Morocco",
+   "location": "Benguerir, Morocco (MA)",
+   "category": "Academic",
+   "archetype": "Hydrologist / Hydrogeologist / Water Resources Specialist",
+   "red_flags": "",
+   "detail": "",
+   "url": "https://www.timeshighereducation.com/unijobs/listing/418959/crsa-postdoctoral-researcher-in-isotope-enabled-ecohydrological-modeling-in-morocco/?LinkSource=PremiumListing"
+  },
+  {
+   "career_ops_score": 3.7,
+   "band": "Maybe",
+   "title": "Geospatial Surveyor",
+   "company": "AECOM",
+   "country": "",
+   "location": "Nottingham, gb",
+   "category": "Consultancy",
+   "archetype": "GIS / Remote Sensing Consultant",
+   "red_flags": "driving licence / own car (-0.5); chartership / PE licence mentioned (-0.3)",
+   "detail": "",
+   "url": "https://jobs.smartrecruiters.com/AECOM2/744000168759849"
+  },
+  {
+   "career_ops_score": 3.2,
+   "band": "Maybe",
+   "title": "Senior EIA Consultant",
+   "company": "Egis Group",
+   "country": "United States",
+   "location": "Castlebar, MO, ie",
+   "category": "Consultancy",
+   "archetype": "Environmental Consultant (water, EIA, environmental planning)",
+   "red_flags": "50 years experience asked (-0.5); chartership / PE licence mentioned (-0.3)",
+   "detail": "",
+   "url": "https://jobs.smartrecruiters.com/EgisGroup/744000168733009"
+  },
+  {
+   "career_ops_score": 3.0,
+   "band": "Maybe",
+   "title": "Ecological Consultant",
+   "company": "Thomson Environmental Consultants",
+   "country": "United Kingdom",
+   "location": "Manchester, ENG, UK",
+   "category": "Consultancy",
+   "archetype": "Environmental Consultant (water, EIA, environmental planning)",
+   "red_flags": "driving licence / own car (-0.5)",
+   "detail": "",
+   "url": "https://uk.indeed.com/viewjob?jk=9141bc4f86d92333"
+  },
+  {
+   "career_ops_score": 3.0,
+   "band": "Maybe",
+   "title": "Senior Environmental Consultant",
+   "company": "SLR Consulting",
+   "country": "Australia",
+   "location": "Mackay, QLD, Australia",
+   "category": "Consultancy",
+   "archetype": "Environmental Consultant (water, EIA, environmental planning)",
+   "red_flags": "10 years experience asked (-0.5)",
+   "detail": "",
+   "url": "https://au.indeed.com/viewjob?jk=d597c328dbc24ae2"
+  }
+ ]
+}
