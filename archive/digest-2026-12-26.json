@@ -1,0 +1,115 @@
+{
+ "date": "2026-12-26",
+ "generated_ist": "2026-12-26 09:31",
+ "counts": {
+  "new_total": 43,
+  "apply_4plus": 0,
+  "maybe_3to4": 3,
+  "by_category": {
+   "Remote": 19,
+   "Ireland/EU": 13,
+   "Consultancy": 5,
+   "India": 4,
+   "Academic": 2
+  }
+ },
+ "run_status": [
+  {
+   "crawler": "consultancy",
+   "ok": true,
+   "exit_code": 0,
+   "minutes": 8.7,
+   "note": ""
+  },
+  {
+   "crawler": "eu",
+   "ok": true,
+   "exit_code": 0,
+   "minutes": 1.2,
+   "note": ""
+  },
+  {
+   "crawler": "india",
+   "ok": true,
+   "exit_code": 0,
+   "minutes": 1.4,
+   "note": ""
+  },
+  {
+   "crawler": "remote",
+   "ok": true,
+   "exit_code": 0,
+   "minutes": 4.9,
+   "note": ""
+  },
+  {
+   "crawler": "academic",
+   "ok": true,
+   "exit_code": 0,
+   "minutes": 10.3,
+   "note": ""
+  },
+  {
+   "crawler": "faculty",
+   "ok": true,
+   "exit_code": 0,
+   "minutes": 9.9,
+   "note": ""
+  },
+  {
+   "crawler": "csir_psu",
+   "ok": true,
+   "exit_code": 0,
+   "minutes": 9.5,
+   "note": ""
+  },
+  {
+   "crawler": "email",
+   "ok": true,
+   "exit_code": 0,
+   "minutes": 0.0,
+   "note": ""
+  }
+ ],
+ "jobs": [
+  {
+   "career_ops_score": 3.5,
+   "band": "Maybe",
+   "title": "Environmental Engineer-madurai",
+   "company": "Enviro care India Pvt ltd",
+   "country": "India",
+   "location": "TN, India",
+   "category": "India",
+   "archetype": "Environmental Consultant (water, EIA, environmental planning)",
+   "red_flags": "",
+   "detail": "",
+   "url": "https://in.indeed.com/viewjob?jk=a3499fee5198c433"
+  },
+  {
+   "career_ops_score": 3.5,
+   "band": "Maybe",
+   "title": "Assistant Professor Of Soil-plant-water Interactions",
+   "company": "",
+   "country": "United States",
+   "location": "",
+   "category": "Academic",
+   "archetype": "Assistant Professor (environmental / civil engineering, climate)",
+   "red_flags": "",
+   "detail": "",
+   "url": "https://www.higheredjobs.com/search/details.cfm?JobCode=179616492&Title=Assistant%20Professor%20Of%20Soil%2Dplant%2Dwater%20Interactions"
+  },
+  {
+   "career_ops_score": 3.0,
+   "band": "Maybe",
+   "title": "Ecological Consultant",
+   "company": "Thomson Environmental Consultants",
+   "country": "United Kingdom",
+   "location": "Cardiff, WLS, UK",
+   "category": "Consultancy",
+   "archetype": "Environmental Consultant (water, EIA, environmental planning)",
+   "red_flags": "driving licence / own car (-0.5)",
+   "detail": "",
+   "url": "https://uk.indeed.com/viewjob?jk=563110db18176c50"
+  }
+ ]
+}
