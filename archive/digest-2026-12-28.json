@@ -1,0 +1,89 @@
+{
+ "date": "2026-12-28",
+ "generated_ist": "2026-12-28 09:18",
+ "counts": {
+  "new_total": 18,
+  "apply_4plus": 0,
+  "maybe_3to4": 1,
+  "by_category": {
+   "Remote": 9,
+   "CSIR/ISRO/PSU": 4,
+   "India": 2,
+   "Ireland/EU": 2,
+   "Consultancy": 1
+  }
+ },
+ "run_status": [
+  {
+   "crawler": "consultancy",
+   "ok": true,
+   "exit_code": 0,
+   "minutes": 8.0,
+   "note": ""
+  },
+  {
+   "crawler": "eu",
+   "ok": true,
+   "exit_code": 0,
+   "minutes": 1.1,
+   "note": ""
+  },
+  {
+   "crawler": "india",
+   "ok": true,
+   "exit_code": 0,
+   "minutes": 1.4,
+   "note": ""
+  },
+  {
+   "crawler": "remote",
+   "ok": true,
+   "exit_code": 0,
+   "minutes": 4.8,
+   "note": ""
+  },
+  {
+   "crawler": "academic",
+   "ok": true,
+   "exit_code": 0,
+   "minutes": 10.3,
+   "note": ""
+  },
+  {
+   "crawler": "faculty",
+   "ok": true,
+   "exit_code": 0,
+   "minutes": 8.7,
+   "note": ""
+  },
+  {
+   "crawler": "csir_psu",
+   "ok": true,
+   "exit_code": 0,
+   "minutes": 8.9,
+   "note": ""
+  },
+  {
+   "crawler": "email",
+   "ok": true,
+   "exit_code": 0,
+   "minutes": 0.0,
+   "note": ""
+  }
+ ],
+ "jobs": [
+  {
+   "career_ops_score": 3.0,
+   "band": "Maybe",
+   "title": "Manager, Climate Change",
+   "company": "CDC Group",
+   "country": "India",
+   "location": "MH, India",
+   "category": "India",
+   "archetype": "Climate Risk / Geospatial Data Scientist",
+   "red_flags": "",
+   "detail": "",
+   "url": "https://in.indeed.com/viewjob?jk=62c55d8bcbf2c313"
+  }
+ ]
+}
